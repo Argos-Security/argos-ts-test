@@ -237,7 +237,7 @@ async function start() {
       const todos = db.prepare(sql).all() as TodoRow[];
 
       return res.json({
-        demo: 'INTENTIONALLY VULNERABLE SQL QUERY — LOCAL TESTING ONLY',
+        demo: 'INTENTIONALLY VULNERABLE SQL QUERY - LOCAL TESTING ONLY',
         query: sql,
         count: todos.length,
         todos: todos.map(serializeTodo),
