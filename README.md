@@ -1,8 +1,8 @@
-# Argos SDK Express Demo — Vulnerable vs Protected
+# Argos SDK Express Demo: Vulnerable vs Protected
 
 A small Express + SQLite todo app that exists to show one thing:
 
-> The same app, the same request, the same vulnerable code — with the Argos
+> The same app, the same request, the same vulnerable code, with the Argos
 > SDK installed, the attack is stopped before the vulnerable handler runs.
 
 It is intentionally vulnerable. **Local demo only. Do not deploy it.**
@@ -21,9 +21,9 @@ npm run demo
 
 `npm run demo` does two passes and asserts the result of each:
 
-1. **Vulnerable** (`DISABLE_ARGOS=true`) — SQL injection returns extra rows and
+1. **Vulnerable** (`DISABLE_ARGOS=true`): SQL injection returns extra rows and
    the XSS / traversal payloads are stored.
-2. **Protected** — the real `argos-sdk` Express middleware, pointed at a local
+2. **Protected**: the real `argos-sdk` Express middleware, pointed at a local
    mock ingestion API, returns `403` for the same three attacks.
 
 ### Actual output
